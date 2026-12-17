@@ -1,0 +1,58 @@
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Minecraft</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        min-height: 100vh;
+        margin: 0;
+        }
+    </style>
+</head>
+<body>
+    
+     <button onclick="zaehlen()" style="font-size: 24px;">Nichts</button>
+
+    <p style="color: white;"><span id="counter">0</span></p>
+
+    <p id="text" style="color: white;">Drücke den Knopf 100 mal um zurück zu kommen!</p>
+
+    <script>
+        let anzahl = 0;
+
+        function zaehlen() {
+            const sound = new Audio("sound.mp3");
+            sound.play();
+
+            anzahl++;
+
+            document.getElementById("counter").textContent = anzahl;
+
+            if (anzahl == 100) {
+                document.getElementById("text").textContent = "Oder doch 150?";
+
+                const sound = new Audio("sound2.mp3");
+                sound.play();
+            }
+
+            if (anzahl == 150) {
+                document.getElementById("text").textContent = "Ich meinte doch 200 mal..";
+
+                const sound = new Audio("sound3.mp3");
+                sound.play();
+            }
+
+            if (anzahl == 200) {
+                window.location.href = "index.html";
+            }
+        }
+    </script>
+    
+</body>
+</html>

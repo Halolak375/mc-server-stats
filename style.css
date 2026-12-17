@@ -1,0 +1,82 @@
+body {
+    background-color: #121212;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    text-align: center;
+    color: white;
+}
+
+h2 {
+    color: white;
+}
+
+h3 {
+    color: white;
+}
+
+nav a {
+ display: inline-block;
+ background-color: lightgray;
+ color: black;
+ padding: 8px 16px;
+ margin: 4px;
+ border-radius: 5px;
+ text-decoration: none;
+}
+
+nav a:hover {
+ background-color: lightslategray;
+ color: black;
+}
+
+footer {
+    font-size: 14px;
+    color: gray;
+    text-align: center;
+}
+
+button {
+    background-color: transparent;
+    color: white;
+    border: none;
+}
+
+a {
+    background-color: transparent;
+    color: white;
+    text-decoration: none;
+    padding: 1px 4px;
+}
+
+.spielerbutton {
+    border-radius: 1px;
+    color: white;
+    padding: 8px 16px;
+}
+
+.spielerbutton a {
+    font-size: 28px;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+table {
+    background-color: #1A1A1A;
+    border-collapse: collapse;
+    color: white;
+    margin-right: auto;
+    margin-left: auto;
+    margin-top: 75px;
+    text-align: center;
+}
+
+th {
+    background-color: #252525;
+    color: white;
+}
+
+td, th {
+    border: 1px solid #333333;
+    padding: 12px;
+}
